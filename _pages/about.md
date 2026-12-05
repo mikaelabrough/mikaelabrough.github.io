@@ -51,6 +51,6 @@ I welcome enquiries from students interested in research on the human and social
 
 Alongside my doctoral research, I worked as a Research Assistant on a Department for Science, Innovation and Technology (DSIT) project examining security convergence and emerging technologies. I previously worked as a Research Assistant at the University of Oxford on qualitative social research projects, including work resulting in two publications on family planning.
 
-I hold an MSc in Social Anthropology from the University of Oxford (2021), supervised by [Dr Ina Zharkevich](https://www.kcl.ac.uk/people/ina-zharkevich), and a BA from McGill University. I grew up in southern Ontario and divide my time outside work between the UK and southern Italy. My first language is English, but I also speak Italian (B2/C1), have working knowledge of French (B1) and have been learning Tagalog (B1) for nearly three years.
+In addition to my PhD, I hold an MSc in Social Anthropology from the University of Oxford (2021), supervised by [Dr Ina Zharkevich](https://www.kcl.ac.uk/people/ina-zharkevich), and a BA from McGill University. I grew up in southern Ontario and divide my time outside work between the UK and southern Italy. My first language is English, but I also speak Italian (B2/C1), have working knowledge of French (B1) and have been learning Tagalog (B1) for nearly three years.
 
 Please feel free to get in touch by email.
