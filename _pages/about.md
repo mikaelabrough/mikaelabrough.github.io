@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <a href='#'>Lecturer in Information Security, Royal Holloway, University of London</a>. mikaela.brough@rhul.ac.uk
+subtitle: <a href='#'>Lecturer in Information Security, Royal Holloway, University of London</a>. PhD in Information Security</a>. mikaela.brough@rhul.ac.uk
 
 profile:
   align: right
@@ -15,9 +15,8 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a [Lecturer](https://pure.royalholloway.ac.uk/en/persons/mik-brough) in the Information Security Group (ISG), part of the Department of Computing, Security and Mathematics at Royal Holloway, University of London (T/F). My research sits at the intersection of anthropology and information security, examining how activists and at-risk communities understand, practise and manage information security in their everyday lives. I am also a [Part-Time Research Associate](https://social-foundations-of-cryptography.gitlab.io) at Kings College London, affiliated with the EPSRC-funded Social Foundations of Cryptography Project from 2026-2027.
+I am a [Lecturer](https://pure.royalholloway.ac.uk/en/persons/mik-brough) in the Information Security Group (ISG), part of the Department of Computing, Security and Mathematics at Royal Holloway, University of London. My research sits at the intersection of anthropology and information security, examining how activists and at-risk communities understand, practise and manage information security in their everyday lives. I am also a [Part-Time Research Associate](https://social-foundations-of-cryptography.gitlab.io) at Kings College London, affiliated with the EPSRC-funded Social Foundations of Cryptography Project from 2026-2027.
 
-I am currently awaiting viva.
 
 #### Research
 
@@ -34,9 +33,9 @@ My current research interests include:
 
 My research often takes an ethnographic approach, combining extended periods of embedded fieldwork, participant observation and formal and informal interviews. Engagement is central to this approach: I work collaboratively with participants and partner organisations, aiming to ensure that the research process and its outputs benefit the communities involved. My work also attends closely to the ethical and practical challenges of conducting research with at-risk groups, including participant safety, data protection and consent.
 
-My former doctoral research was undertaken within the [EPSRC Centre for Doctoral Training (CDT) in Cyber Security for the Everyday](https://royalholloway.ac.uk/research-and-teaching/departments-and-schools/information-security/studying-here/centre-for-doctoral-training-in-cyber-security-for-the-everyday/current-cdt-researchers/), an interdisciplinary doctoral centre bringing together researchers in cryptography, systems security and the social sciences. It was supervised by [Professor Rikke Bjerg Jensen](https://pure.royalholloway.ac.uk/en/persons/rikke-bjerg-jensen) and [Professor Martin Albrecht](https://www.kcl.ac.uk/people/martin-albrecht), an ethnographer and a cryptographer respectively.
+I completed my PhD in 2026, undertaken within the [EPSRC Centre for Doctoral Training (CDT) in Cyber Security for the Everyday](https://royalholloway.ac.uk/research-and-teaching/departments-and-schools/information-security/studying-here/centre-for-doctoral-training-in-cyber-security-for-the-everyday/current-cdt-researchers/), an interdisciplinary doctoral centre bringing together researchers in cryptography, systems security and the social sciences. It was supervised by [Professor Rikke Bjerg Jensen](https://pure.royalholloway.ac.uk/en/persons/rikke-bjerg-jensen) and [Professor Martin Albrecht](https://www.kcl.ac.uk/people/martin-albrecht), an ethnographer and a cryptographer respectively.
 
-For this research, I studied information security management within the UK climate movement and the Philippine environmental movement. In the Philippines, I led a over two-year formal collaboration with local universities and environmental advocacy groups, involving multiple periods of fieldwork. Publications arising from this research are currently under review. 
+For this research, I studied information security practices within the UK climate movement and the Philippine environmental movement. In the Philippines, I led a over two-year formal collaboration with environmental advocacy groups, involving nealy six months of fieldwork. Publications arising from this research are currently under review. 
 
 Further details of my projects are available [here](https://mikaelabrough.github.io/projects) as well as a list of [talks](https://mikaelabrough.github.io/projects).
 
@@ -46,7 +45,7 @@ I currently teach Security Management and Introduction to Information Security a
 
 Prior to my appointment as Lecturer, I worked as a teaching assistant across a range of modules, including Security Management, Introduction to Cryptography and Programming and Statistics. I have experience teaching programming primarily in Python, with working knowledge of R, C and Java.
 
-I welcome enquiries from students interested in research on the human and social dimensions of security, including digital rights and surveillance, security practices in organisations and communities and qualitative and participatory approaches to security research. I also am supervising undergraduate projects across a wide range of technical cyber security topics (e,g, topics in cloud security, network modelling and malware analysis).
+I welcome enquiries from students interested in research on the human and social dimensions of security, including digital rights and surveillance, security practices in organisations and communities and qualitative and participatory approaches to security research. I also supervise undergraduate projects across a wide range of technical cyber security topics (e,g, in cloud security, network modelling and malware analysis).
 
 #### Background
 
